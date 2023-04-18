@@ -1,3 +1,41 @@
+## Users
+
+## **Sign up**
+
+As a new user, I should be able to clearly see a “Sign Up” button which leads to either a separate sign up page or modal.
+
+On the sign up page:
+* Should contain styled fields for preferred username, email, and password.
+* Successful signup should automatically log a user in and redirect to the homepage, where the user will see the landing page games panel.
+* Unsuccessful signup should render descriptive error messages on the form that inform the user how to fix the errors.
+* Upon successful sign up and subsequent login, the user should no longer see the “Sign Up” button.
+* There should be an option on the form to continue as a Demo User.
+***
+
+## **Login**
+
+As an existing user that is currently signed out, I should be able to clearly see a “Login” button which leads to either a separate login page or modal.
+On the login page:
+* Should contain styled fields for login email/username and password.
+* Successful login should redirect to the home page, where the user should see the store games panel.
+* Unsuccessful login should render descriptive errors on the form that clearly informs the user how to fix their errors.
+* Upon successful login, the user should no longer see the “Login” button.
+* There should be an option on the form to continue as a Demo User.
+***
+
+## **Demo User**
+* As an unregistered user, I should see a Demo User button on both the `/signup` and `/login` pages.
+* When I visit either the `/signup` or `/login` pages:
+    * I want to be able to click on the Demo User button to log in automatically as a guest.
+    * So that I can test the site's features without having to sign up or log in.
+
+## **Logout**
+
+A signed in user should clearly see a Logout button which prompts a warning if the user really wants to logout.
+* The button should not be visible to non-logged-in users.
+***
+
+
 ## FEATURE: Games 🎮
 
 ### Read all games
